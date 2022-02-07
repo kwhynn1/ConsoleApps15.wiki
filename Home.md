@@ -2,7 +2,7 @@
 
 ## Course: Computing
 
-## CO453 Lesson : Mon 10:00 Derek
+## CO453 
 1. [App01: Distance Converter](https://github.com/kwhynn1/ConsoleApps15/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator]()   
 3. [App03: Student Marks]()   
