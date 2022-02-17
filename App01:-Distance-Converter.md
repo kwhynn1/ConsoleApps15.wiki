@@ -69,11 +69,11 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.68 |The constant value is the reason why the output it is lower but when it is rounded to the whole number both values are the same |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0000062137273664 | When the number is rounded up, it is the same.| |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 |   |
 | 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
 
 ### Invalid Black Box
