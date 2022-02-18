@@ -43,18 +43,14 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 
-One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ### Screen Shot 2 
-Entering an invalid distance. 
 ![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error_Dis.PNG)
+Entering an invalid distance. 
 ### Screen Shot 3
-Entering an invalid choice of distance unit.
 ![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error%20unit.PNG)
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+Entering an invalid choice of distance unit.
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
