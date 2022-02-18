@@ -45,11 +45,15 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+
 ### Screen Shot 2 
 ![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error_Dis.PNG)
+
 Entering an invalid distance. 
+
 ### Screen Shot 3
 ![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error%20unit.PNG)
+
 Entering an invalid choice of distance unit.
 
 ## Feature Testing
