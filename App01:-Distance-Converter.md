@@ -49,11 +49,10 @@ One Sample Conversion with valid data
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ### Screen Shot 2 
 Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
+![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error_Dis.PNG)
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+![Screen Shot](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App01/Diagram/error%20unit.PNG)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
