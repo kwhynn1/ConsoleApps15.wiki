@@ -65,8 +65,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Round the results to 2 decimal places.
+2. Can't cancel a choice once it is selected.
+3. Add more unit choices in the future
+4. Work on the UI
+5. Improve the code metrics for the App.
