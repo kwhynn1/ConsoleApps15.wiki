@@ -63,9 +63,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Unit Test](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App02/Diagram/app02test.PNG)
 
 
-
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
+
 1. Improvement, Extension or limitation
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
