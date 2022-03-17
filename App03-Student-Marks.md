@@ -29,14 +29,13 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 ![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/Class.PNG)
 
-## Testing
-![Unit Test](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/unittest.PNG)
 
 ### Console Screen Shot
 ![App03](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/console.PNG)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+![Unit Test](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/unittest.PNG)
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
