@@ -27,13 +27,13 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
-*to be inserted by the student*
+![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/Class.PNG)
+
 ## Testing
+![Unit Test](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/unittest.PNG)
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
-
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![App03](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/console.PNG)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
