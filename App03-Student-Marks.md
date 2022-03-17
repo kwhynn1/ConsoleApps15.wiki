@@ -23,12 +23,12 @@ The first version of this application will allow a tutor to enter a single mark 
 | 50-59 | C | Lower Second Class |
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
+
 ## Design
 ### UML: Use Case Diagram
 *to be inserted by the student*
 ### UML: Class Diagram 
 ![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/Class.PNG)
-
 
 ### Console Screen Shot
 ![App03](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/console.PNG)
@@ -37,9 +37,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Unit Test](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App03/Diagrams/unittest.PNG)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Refactor Min and Max methods in the future
+2. Can't cancel a choice once it is selected.
+3. Work on the UI
+4. Improve the code metrics for the App.
+5. Add a option to cancel a choice in the future
