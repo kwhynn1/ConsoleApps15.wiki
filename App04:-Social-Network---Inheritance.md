@@ -47,8 +47,8 @@ The user can:-
 ![Remove Post](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/removepost.PNG)
 
 ## Evaluation (10 Marks)
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Work on print out messages.
+2. Create web version in the future.
+3. Work on the UI
+4. Improve the code metrics for the App.
+5. Add a option to cancel a choice in the future
