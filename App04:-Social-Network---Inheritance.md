@@ -31,7 +31,7 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/CD.PNG)
 ## Testing (18 marks)
-<p>Add Posts</p>
+Add Posts
 ![Add Message](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/addmessage.PNG)
 Add Comment
 ![Add Comment](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/comment.PNG)
