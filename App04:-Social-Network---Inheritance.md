@@ -31,20 +31,14 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/CD.PNG)
 ## Testing (18 marks)
-Add Posts
+
 ![Add Message](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/addmessage.PNG)
-Add Comment
 ![Add Comment](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/comment.PNG)
-Display By Author
-![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/disbyauthor.PNG)
-Display All Posts
-![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/display.PNG)
-Like Post
-![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/likepost.PNG)
-Unlike Post
-![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/unlikepost.PNG)
-Remove Post
-![Class Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/removepost.PNG)
+![DisplayByAuthor](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/disbyauthor.PNG)
+![Display Post](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/display.PNG)
+![Like Post](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/likepost.PNG)
+![Unlike Post](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/unlikepost.PNG)
+![Remove Post](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagrams/removepost.PNG)
 
 ## Evaluation (10 Marks)
 1. Improvement, Extension or limitation
