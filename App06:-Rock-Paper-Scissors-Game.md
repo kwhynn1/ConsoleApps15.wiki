@@ -39,7 +39,7 @@ The application should:
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/ucd.PNG)
+![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
 ## Game Testing
 ### Screen Shots (20 Marks)
 ![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351514-951cca82-da6d-4781-af98-34a63db9ae93.png)
