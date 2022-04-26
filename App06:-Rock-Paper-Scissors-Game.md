@@ -39,28 +39,18 @@ The application should:
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/ucd.PNG)
 ## Game Testing
 ### Screen Shots (20 Marks)
-<img width="279" alt="image" src="https://user-images.githubusercontent.com/91390530/165350712-c2186497-f1a0-4873-86c8-750990308510.png">
- 
-<img width="185" alt="image" src="https://user-images.githubusercontent.com/91390530/165351195-fec424d3-2ed2-40aa-bcde-72974d4da335.png">
-
-<img width="127" alt="image" src="https://user-images.githubusercontent.com/91390530/165351514-951cca82-da6d-4781-af98-34a63db9ae93.png">
-
-<img width="278" alt="image" src="https://user-images.githubusercontent.com/91390530/165351815-dffb990b-0928-4931-a937-11bbdb3b3e7e.png">
-
-<img width="165" alt="image" src="https://user-images.githubusercontent.com/91390530/165352218-4f81bff3-f18b-46b9-86cc-4a77dea555a9.png">
-
-<img width="169" alt="image" src="https://user-images.githubusercontent.com/91390530/165352485-c8dddc5d-3b08-43ca-9f25-9cd23dfff6d9.png">
+![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351514-951cca82-da6d-4781-af98-34a63db9ae93.png)
+![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351815-dffb990b-0928-4931-a937-11bbdb3b3e7e.png)
+![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165352218-4f81bff3-f18b-46b9-86cc-4a77dea555a9.png)
+![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165352485-c8dddc5d-3b08-43ca-9f25-9cd23dfff6d9.png)
 
 
-
-*At least 4 screen shots Game start, middle and ending (win and lose)*
 ### Game Walkthrough (20 Marks awarded in Testing)
 https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=sharing 
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. As an Extension I would add an extra option just to spice up the game
