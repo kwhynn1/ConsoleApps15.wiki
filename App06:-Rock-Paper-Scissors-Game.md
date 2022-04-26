@@ -63,8 +63,8 @@ https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=shari
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. As an Extension I would add an extra option just to spice up the game
+2. As a limitation I would only put player vs player as playing against a computer is too complicated
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
