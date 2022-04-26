@@ -58,6 +58,7 @@ The application should:
 
 *At least 4 screen shots Game start, middle and ending (win and lose)*
 ### Game Walkthrough (20 Marks awarded in Testing)
+https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=sharing 
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
