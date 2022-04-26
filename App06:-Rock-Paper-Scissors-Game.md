@@ -42,7 +42,7 @@ The application should:
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
 ## Game Testing
 ### Screen Shots (20 Marks)
-###
+### Yes
 ![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351514-951cca82-da6d-4781-af98-34a63db9ae93.png)
 ###
 ![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351815-dffb990b-0928-4931-a937-11bbdb3b3e7e.png)
