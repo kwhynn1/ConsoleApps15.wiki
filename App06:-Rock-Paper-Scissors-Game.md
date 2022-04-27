@@ -54,6 +54,13 @@ The application should:
 ###
 ![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165352485-c8dddc5d-3b08-43ca-9f25-9cd23dfff6d9.png)
 
+###<img width="393" alt="image" src="https://user-images.githubusercontent.com/91390530/165644409-d88149e0-fae0-4989-8f62-44015ce27104.png">
+
+###<img width="379" alt="image" src="https://user-images.githubusercontent.com/91390530/165644614-8d346e04-1897-4f6e-a7fc-975a46f978c4.png">
+
+<img width="277" alt="image" src="https://user-images.githubusercontent.com/91390530/165644759-e92e099b-926d-41d6-b4ae-2c9486f9be06.png">
+
+
 
 ### Game Walkthrough (20 Marks awarded in Testing)
 
@@ -64,6 +71,6 @@ https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=shari
 *The student should add five limitations or useful extensions that could be added to the application*
 1. As an Extension I would add an extra option just to spice up the game
 2. As a limitation I would only put player vs player as playing against a computer is too complicated
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+3. As an Improvement I would make the players play to the death
+4. As a limitation Id careful about the options of giving rounds
+5. As an extension I would give a reward for the winner
