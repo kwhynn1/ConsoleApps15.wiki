@@ -38,10 +38,7 @@ The application should:
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/ucd.PNG)
 
 ## Use Case Descriptions (20 Marks)
-1. Player Interacts with game.
-2. Player1  makes a choice.
-3. PLayer1 choice is executed.
-4. Player1 closes game.
+
 
 ## Game Class Diagram (20 marks)
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
@@ -72,5 +69,5 @@ https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=shari
 1. Print out the high score table based on the highest score.
 2. Add a windows version in the future.
 3. Improve the program code metrics.
-4. Add more options for gameplayer live 4 v 4 players.
+4. Add more options for gameplay for 4 players.
 5. Add the ability to cancel your choice.
