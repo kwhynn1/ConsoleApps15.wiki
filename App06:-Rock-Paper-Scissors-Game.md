@@ -65,9 +65,8 @@ The application should:
 https://drive.google.com/file/d/1t74NEDFd7-j2CTnmDiVo3ha_VaQhEfSV/view?usp=sharing 
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. As an Extension I would add an extra option just to spice up the game
-2. As a limitation I would only put player vs player as playing against a computer is too complicated
-3. As an Improvement I would make the players play to the death
-4. As a limitation Id careful about the options of giving rounds
-5. As an extension I would give a reward for the winner
+1. Print out the high score table based on the highest score.
+2. Add a windows version in the future.
+3. Improve the program code metrics.
+4. Add more options for gameplayer live 4 v 4 players.
+5. Add the ability to cancel your choice.
