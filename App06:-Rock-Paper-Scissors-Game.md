@@ -43,18 +43,19 @@ The application should:
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
 
 ## Game Testing
+
 ### Screen Shots (20 Marks)
 
-###Player Vs Player High score
+### Player Vs Player High score
 ![Player Vs Player High score](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/higscore.PNG)
 
-###Player vs Player
+### Player vs Player
 ![Player vs Player](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervsplayer.PNG)
 
-###Player vs
+### Player vs
 ![Player vs](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervs.PNG)
 
-###High Score
+### High Score
 ![High Score](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/higscore.PNG)
 
 
