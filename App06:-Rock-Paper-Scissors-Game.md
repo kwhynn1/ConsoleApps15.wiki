@@ -47,12 +47,15 @@ The application should:
 
 ###Player Vs Player High score
 ![Player Vs Player High score](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/higscore.PNG)
+
 ###Player vs Player
 ![Player vs Player](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervsplayer.PNG)
+
 ###Player vs
 ![Player vs](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervs.PNG)
-###
-![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165644409-d88149e0-fae0-4989-8f62-44015ce27104.png)
+
+###High Score
+![High Score](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/higscore.PNG)
 
 
 ### Game Walkthrough (20 Marks awarded in Testing)
