@@ -38,7 +38,11 @@ The application should:
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/ucd.PNG)
 
 ## Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+1. Player Interacts with game.
+2. Player1  makes a choice.
+3. PLayer1 choice is executed.
+4. Player1 closes game.
+
 ## Game Class Diagram (20 marks)
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
 
