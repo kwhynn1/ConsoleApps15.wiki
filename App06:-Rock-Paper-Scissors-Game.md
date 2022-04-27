@@ -45,21 +45,14 @@ The application should:
 ## Game Testing
 ### Screen Shots (20 Marks)
 
+###Player Vs Player High score
+![Player Vs Player High score](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/higscore.PNG)
+###Player vs Player
+![Player vs Player](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervsplayer.PNG)
+###Player vs
+![Player vs](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/playervs.PNG)
 ###
-![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351514-951cca82-da6d-4781-af98-34a63db9ae93.png)
-###
-![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165351815-dffb990b-0928-4931-a937-11bbdb3b3e7e.png)
-###
-![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165352218-4f81bff3-f18b-46b9-86cc-4a77dea555a9.png)
-###
-![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165352485-c8dddc5d-3b08-43ca-9f25-9cd23dfff6d9.png)
-
-###<img width="393" alt="image" src="https://user-images.githubusercontent.com/91390530/165644409-d88149e0-fae0-4989-8f62-44015ce27104.png">
-
-###<img width="379" alt="image" src="https://user-images.githubusercontent.com/91390530/165644614-8d346e04-1897-4f6e-a7fc-975a46f978c4.png">
-
-<img width="277" alt="image" src="https://user-images.githubusercontent.com/91390530/165644759-e92e099b-926d-41d6-b4ae-2c9486f9be06.png">
-
+![Game Use Case Diagram](https://user-images.githubusercontent.com/91390530/165644409-d88149e0-fae0-4989-8f62-44015ce27104.png)
 
 
 ### Game Walkthrough (20 Marks awarded in Testing)
