@@ -37,9 +37,6 @@ The application should:
 ## Game Use Case Diagram (20 Marks)
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/ucd.PNG)
 
-## Use Case Descriptions (20 Marks)
-
-
 ## Game Class Diagram (20 marks)
 ![Game Use Case Diagram](https://github.com/kwhynn1/ConsoleApps15/blob/master/ConsoleAppProject/App05/Diagrams/gcd.PNG)
 
